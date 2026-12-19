@@ -208,3 +208,4 @@ a.dk-name::after{content:"";position:absolute;inset:0}
 .std-label{font-family:"Space Mono",monospace;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
 .std-datum{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;font-size:clamp(22px,2.2vw,30px);line-height:1.1}
 .std-text{font-weight:300;font-size:clamp(17px,1.6vw,22px);color:var(--sek-dunkel)}
+.std{gap:8px 20px}
