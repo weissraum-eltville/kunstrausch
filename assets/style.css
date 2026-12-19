@@ -197,14 +197,14 @@ a.dk-name::after{content:"";position:absolute;inset:0}
 @media (max-width:560px){.dk-raster{grid-template-columns:1fr 1fr;gap:12px}.dk-name{padding:10px 12px 14px;font-size:17px}}
 /* Danke-Seite, Runde 2: ruhigere Überschriften, zwei Terminkarten, Gastgeber */
 .titel{font-weight:300;font-size:clamp(36px,4.6vw,68px);line-height:1.05;letter-spacing:-.01em;text-transform:none}
-.termine{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
-.termine .termin-kasten{flex-direction:column;flex-wrap:nowrap;gap:28px}
-.termine .termin-datum,.termine .termin-text{flex:none}
-.termine .termin-tag{font-size:clamp(72px,8vw,140px);white-space:nowrap}
-.termine .termin-wo{font-size:clamp(30px,3.4vw,52px)}
+.termine{display:flex;flex-direction:column;gap:24px}
 .gastgeber{display:flex;flex-direction:column;gap:20px;padding-top:28px;border-top:1px solid var(--orange)}
 .gastgeber h3{font-weight:300;font-size:clamp(26px,3vw,42px);line-height:1.1}
 .gastgeber ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:4px 32px}
 .gastgeber li{padding:12px 0;border-bottom:1px solid rgba(245,236,221,.25);font-weight:400;font-size:clamp(20px,1.9vw,26px)}
-.termine .termin-wo{font-weight:500;text-transform:none;letter-spacing:-.01em}
-.termine .termin-was{font-size:17px;letter-spacing:.12em}
+.termin-wo{font-weight:500;text-transform:none;letter-spacing:-.01em}
+.termin-was{font-size:17px;letter-spacing:.12em}
+.std{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 32px;padding:20px clamp(20px,3vw,40px);border:1px solid rgba(245,236,221,.35)}
+.std-label{font-family:"Space Mono",monospace;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.std-datum{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;font-size:clamp(22px,2.2vw,30px);line-height:1.1}
+.std-text{font-weight:300;font-size:clamp(17px,1.6vw,22px);color:var(--sek-dunkel)}
