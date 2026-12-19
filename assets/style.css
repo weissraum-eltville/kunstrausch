@@ -171,3 +171,27 @@ a.name::after{content:"";position:absolute;inset:0}
 a.ortlink{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
 a.ortlink:hover{text-decoration-thickness:2px}
 .loc-text a.ortlink{align-self:flex-start}
+
+/* Nach dem Kunstrausch: Danke-Seite */
+.tage{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;letter-spacing:-.03em;color:var(--creme)}
+.dank-text{max-width:820px;padding-right:var(--rand);font-weight:300;font-size:clamp(20px,calc(var(--s)*2.4),34px);line-height:1.35}
+.termin-kasten{display:flex;flex-wrap:wrap;gap:24px 64px;padding:clamp(24px,4vw,64px);background:var(--creme);color:var(--bordeaux)}
+.termin-datum{flex:1 1 260px;display:flex;flex-direction:column;gap:8px}
+.termin-tag{font-weight:500;font-size:clamp(96px,14vw,220px);line-height:.85;letter-spacing:-.04em}
+.termin-datum strong{font-family:"Playfair Display",serif;font-style:italic;font-weight:700;font-size:clamp(32px,4vw,60px);line-height:1.05;color:var(--sek-hell)}
+.termin-text{flex:2 1 380px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px;border-top:1px solid var(--linie);padding-top:20px}
+.termin-was{font-family:"Space Mono",monospace;font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--sek-hell)}
+.termin-wo{font-weight:600;font-size:clamp(36px,5.5vw,84px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+.termin-satz{max-width:620px;font-weight:300;font-size:clamp(20px,2.2vw,30px);line-height:1.35}
+.dank-intro{max-width:880px;font-weight:300;font-size:clamp(20px,2.4vw,32px);line-height:1.35}
+.dk-raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:24px}
+.dk{position:relative;display:flex;flex-direction:column;background:var(--creme);color:var(--bordeaux);transition:background-color .2s ease,color .2s ease}
+.dk img,.dk .leer{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:var(--karte)}
+.dk-name{padding:14px 16px 18px;font-weight:300;font-size:clamp(20px,1.8vw,26px);line-height:1.15;text-decoration:none}
+a.dk-name::after{content:"";position:absolute;inset:0}
+.dank-orte{display:flex;flex-direction:column;gap:10px;padding-top:20px;border-top:1px solid var(--orange);font-family:"Space Mono",monospace;font-size:15px;line-height:1.7;color:var(--sek-dunkel)}
+.dank-orte b{font-family:Jost,sans-serif;font-weight:500;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
+.projekt .projekt-klein{margin-top:24px;font-size:clamp(16px,1.5vw,20px)}
+@media (hover:hover){.dk:hover{background:var(--bordeaux);color:var(--creme)}}
+@media (prefers-reduced-motion:reduce){.dk{transition:none}}
+@media (max-width:560px){.dk-raster{grid-template-columns:1fr 1fr;gap:12px}.dk-name{padding:10px 12px 14px;font-size:17px}}
